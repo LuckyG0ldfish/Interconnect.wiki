@@ -9,3 +9,9 @@ docker run --name repo alpine/git clone https://github.com/docker/getting-starte
 cd getting-started
 
 docker build -t docker101tutorial . 
+
+docker run -d -p 80:80 \ --name docker-tutorial docker101tutorial 
+
+docker tag projectname username/projectname
+
+docker push username/projectname
